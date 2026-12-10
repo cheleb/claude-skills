@@ -1,0 +1,11 @@
+#@when magnum
+services:
+  db:
+    image: {{o.postgresImage}}
+    restart: always
+    environment:
+      - "POSTGRES_USER=docker"
+      - "POSTGRES_PASSWORD=docker"
+      - "POSTGRES_DB={{dbName}}"
+    ports:
+      - "5432:5432"

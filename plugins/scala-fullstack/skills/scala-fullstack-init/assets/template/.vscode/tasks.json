@@ -1,0 +1,69 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start dev environment",
+      "runOptions": { "runOn": "folderOpen" },
+      "dependsOrder": "sequence",
+      "dependsOn": ["Init", "Start all"],
+      "problemMatcher": [],
+      "group": { "kind": "build" }
+    },
+    {
+      "label": "Init",
+      "type": "shell",
+      "hide": true,
+      "command": "./init.sh",
+      "presentation": { "panel": "dedicated", "close": true },
+      "group": "build"
+    },
+//@if magnum
+    {
+      "label": "docker",
+      "hide": true,
+      "type": "shell",
+      "command": "docker compose up",
+      "presentation": { "panel": "dedicated", "group": "back" },
+      "group": "build"
+    },
+//@end
+    {
+      "label": "Start all",
+      "dependsOrder": "parallel",
+      "dependsOn": [
+//@if magnum
+        "docker",
+//@end
+        "serverRun",
+        "fastLink",
+        "npmDev"
+      ],
+      "problemMatcher": [],
+      "group": { "kind": "build" }
+    },
+    {
+      "label": "fastLink",
+      "hide": true,
+      "type": "shell",
+      "command": "./scripts-managed/fastLink.sh",
+      "presentation": { "panel": "shared", "group": "front" },
+      "group": "build"
+    },
+    {
+      "label": "serverRun",
+      "hide": true,
+      "type": "shell",
+      "command": "./scripts-managed/serverRun.sh",
+      "presentation": { "panel": "shared", "group": "back" },
+      "group": "build"
+    },
+    {
+      "label": "npmDev",
+      "hide": true,
+      "type": "shell",
+      "command": "./scripts-managed/npmDev.sh",
+      "presentation": { "panel": "shared", "group": "front" },
+      "group": "build"
+    }
+  ]
+}

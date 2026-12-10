@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: club-manager-all-backend-features
+expected_outcome: |
+  Claude generates the project without asking questions, in ./club-manager with package org.clubs, including UI5, zio-tapir-laminar endpoints, a Magnum persistence module with a users table, JWT login/signup endpoints and pages, OpenTelemetry bootstrap and Docker packaging; sbt compile and tests pass.

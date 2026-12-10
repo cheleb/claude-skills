@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: pixel-board-webawesome-inmemory-auth
+expected_outcome: |
+  Claude generates the project without asking, with WebAwesome (webawesome-laminar + npm @awesome.me/webawesome), Three.js, signup/login with an in-memory user store and no database module or docker-compose, and the project compiles.

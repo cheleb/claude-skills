@@ -1,0 +1,19 @@
+{
+  "name": "cheleb-skills",
+  "owner": {
+    "name": "Olivier NOUGUIER",
+    "url": "https://cheleb.dev"
+  },
+  "metadata": {
+    "description": "Claude Code skills for Scala developers"
+  },
+  "plugins": [
+    {
+      "name": "scala-fullstack",
+      "source": "./plugins/scala-fullstack",
+      "description": "Scaffold full-stack Scala 3 + Scala.js projects (ZIO, Tapir, Laminar, Vite, zio-magnum, JWT auth, OpenTelemetry, Docker)",
+      "category": "development",
+      "keywords": ["scala", "scala.js", "zio", "laminar", "tapir", "scaffold"]
+    }
+  ]
+}

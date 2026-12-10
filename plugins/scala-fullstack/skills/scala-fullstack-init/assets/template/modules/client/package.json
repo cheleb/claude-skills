@@ -1,0 +1,28 @@
+{
+  "name": "{{projectId}}",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+//@if ui5
+    "@ui5/webcomponents": "{{npm.ui5}}",
+    "@ui5/webcomponents-fiori": "{{npm.ui5}}",
+    "@ui5/webcomponents-icons": "{{npm.ui5}}",
+//@end
+//@if webawesome
+    "@awesome.me/webawesome": "{{npm.webawesome}}",
+//@end
+//@if threejs
+    "three": "{{npm.three}}",
+//@end
+  },
+  "devDependencies": {
+    "@scala-js/vite-plugin-scalajs": "{{npm.viteScalajs}}",
+    "vite": "{{npm.vite}}"
+  }
+}

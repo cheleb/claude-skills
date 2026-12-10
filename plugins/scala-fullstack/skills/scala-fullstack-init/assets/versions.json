@@ -1,0 +1,49 @@
+{
+  "maven": {
+    "scala": { "version": "3.10.1", "coord": "org.scala-lang:scala3-library_3" },
+    "sbt": { "version": "1.13.2", "coord": "org.scala-sbt:sbt" },
+    "scalafmt": { "version": "3.11.5", "coord": "org.scalameta:scalafmt-core_2.13" },
+
+    "sbtScalajs": { "version": "1.23.0", "coord": "org.scala-js:sbt-scalajs_2.12_1.0" },
+    "sbtCrossproject": { "version": "1.4.0", "coord": "org.portable-scala:sbt-scalajs-crossproject_2.12_1.0" },
+    "sbtScalafmt": { "version": "2.6.2", "coord": "org.scalameta:sbt-scalafmt_2.12_1.0" },
+    "sbtScalafix": { "version": "0.14.10", "coord": "ch.epfl.scala:sbt-scalafix_2.12_1.0" },
+    "sbtBuildinfo": { "version": "0.14.0", "coord": "com.eed3si9n:sbt-buildinfo_2.12_1.0" },
+    "sbtNativePackager": { "version": "1.13.0", "coord": "com.github.sbt:sbt-native-packager_2.12_1.0" },
+    "sbtFullstackJs": { "version": "0.8.0", "coord": "dev.cheleb:sbt-fullstack-js_2.12_1.0" },
+    "sbtRevolver": { "version": "0.10.0", "coord": "io.spray:sbt-revolver_2.12_1.0" },
+
+    "zio": { "version": "2.1.27", "coord": "dev.zio:zio_3" },
+    "zioJson": { "version": "1.1.3", "coord": "dev.zio:zio-json_3" },
+    "zioConfig": { "version": "4.1.3", "coord": "dev.zio:zio-config_3" },
+    "zioLogging": { "version": "2.5.5", "coord": "dev.zio:zio-logging_3" },
+    "tapir": { "version": "1.14.2", "coord": "com.softwaremill.sttp.tapir:tapir-core_3" },
+    "zioLaminarTapir": { "version": "8.2.1", "coord": "dev.cheleb:zio-tapir-server_3" },
+    "zioMagnum": { "version": "4.2.1", "coord": "dev.cheleb:zio-magnum_3" },
+    "chimney": { "version": "2.1.2", "coord": "io.scalaland:chimney_3" },
+    "flyway": { "version": "13.13.0", "coord": "org.flywaydb:flyway-core" },
+    "postgresql": { "version": "42.7.15", "coord": "org.postgresql:postgresql" },
+    "javaJwt": { "version": "4.6.2", "coord": "com.auth0:java-jwt" },
+    "zioOpenTelemetryBootstrap": { "version": "0.0.5", "coord": "dev.cheleb:zio-opentelemetry-bootstrap_3" },
+    "otelRuntimeTelemetry": { "version": "2.33.1-alpha", "coord": "io.opentelemetry.instrumentation:opentelemetry-runtime-telemetry" },
+    "munit": { "version": "1.3.6", "coord": "org.scalameta:munit_3" },
+
+    "scalajsDom": { "version": "2.8.1", "coord": "org.scala-js:scalajs-dom_sjs1_3" },
+    "laminar": { "version": "17.2.1", "coord": "com.raquo:laminar_sjs1_3" },
+    "frontroute": { "version": "0.19.0", "coord": "io.frontroute:frontroute_sjs1_3" },
+    "laminarFormDerivation": { "version": "1.8.5", "coord": "dev.cheleb:laminar-form-derivation-ui5_sjs1_3" },
+    "webawesomeLaminar": { "version": "3.14.1", "coord": "io.github.nguyenyou:webawesome-laminar_sjs1_3" },
+    "threesjs": { "version": "0.3.0", "coord": "dev.cheleb:threesjs_sjs1_3" }
+  },
+  "npm": {
+    "vite": { "version": "^8.0.0", "package": "vite" },
+    "viteScalajs": { "version": "^1.1.0", "package": "@scala-js/vite-plugin-scalajs" },
+    "ui5": { "version": "2.29.0", "package": "@ui5/webcomponents" },
+    "webawesome": { "version": "3.14.0", "package": "@awesome.me/webawesome" },
+    "three": { "version": "0.187.0", "package": "three" }
+  },
+  "other": {
+    "postgresImage": { "version": "postgres:18-alpine" },
+    "dockerBaseImage": { "version": "azul/zulu-openjdk-alpine:25-jre-latest" }
+  }
+}

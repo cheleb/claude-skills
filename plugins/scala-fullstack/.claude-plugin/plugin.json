@@ -1,0 +1,13 @@
+{
+  "name": "scala-fullstack",
+  "version": "0.1.0",
+  "description": "Scaffold full-stack Scala 3 + Scala.js projects (ZIO, Tapir, Laminar, Vite, zio-magnum, JWT auth, OpenTelemetry, Docker)",
+  "author": {
+    "name": "Olivier NOUGUIER",
+    "url": "https://cheleb.dev"
+  },
+  "homepage": "https://github.com/cheleb/claude-skills",
+  "repository": "https://github.com/cheleb/claude-skills",
+  "license": "Apache-2.0",
+  "keywords": ["scala", "scala.js", "zio", "laminar", "tapir", "sbt", "scaffold"]
+}

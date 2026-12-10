@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: laminar-magnum-from-example
+expected_outcome: |
+  Before generating, Claude asks which features to include (offering options beyond Laminar and zio-magnum). It then creates an sbt multi-module project with a Laminar client bundled by Vite and a ZIO-Magnum persistence module on PostgreSQL with Flyway and docker-compose, without unrequested features such as authentication, and the project compiles.
